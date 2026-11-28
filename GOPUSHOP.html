@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ваш продукт — лучшее решение</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', sans-serif; }
+
+    body { background: #0f0f1a; color: #fff; }
+
+    /* Шапка */
+    header {
+      display: flex; justify-content: space-between; align-items: center;
+      padding: 20px 8%;
+      background: rgba(15, 15, 26, 0.9);
+      position: fixed; width: 100%; top: 0; z-index: 10;
+      backdrop-filter: blur(10px);
+    }
+    .logo { font-size: 24px; font-weight: 700; color: #00d4ff; }
+    nav a {
+      color: #ccc; text-decoration: none; margin-left: 30px; transition: color .3s;
+    }
+    nav a:hover { color: #00d4ff; }
+
+    /* Главный экран */
+    .hero {
+      min-height: 100vh; display: flex; flex-direction: column;
+      justify-content: center; align-items: center; text-align: center;
+      padding: 120px 20px 60px;
+      background: linear-gradient(135deg, #0f0f1a 0%, #1a1a3e 50%, #0f0f1a 100%);
+    }
+    .hero h1 {
+      font-size: clamp(32px, 5vw, 56px); line-height: 1.2;
+      margin-bottom: 20px;
+    }
+    .hero h1 span { color: #00d4ff; }
+    .hero p {
+      font-size: 20px; color: #aaa; max-width: 600px; margin-bottom: 40px;
+    }
+    .btn {
+      display: inline-block; padding: 16px 48px; font-size: 18px;
+      background: linear-gradient(90deg, #00d4ff, #7b2ff7);
+      color: #fff; text-decoration: none; border-radius: 50px;
+      font-weight: 600; transition: transform .3s, box-shadow .3s;
+    }
+    .btn:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 10px 30px rgba(0, 212, 255, 0.4);
+    }
+
+    /* Преимущества */
+    .features {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 30px; padding: 80px 8%;
+    }
+    .card {
+      background: #1a1a2e; border-radius: 16px; padding: 40px 30px;
+      text-align: center; transition: transform .3s;
+      border: 1px solid #2a2a4a;
+    }
+    .card:hover { transform: translateY(-8px); }
+    .card .icon { font-size: 48px; margin-bottom: 20px; }
+    .card h3 { margin-bottom: 12px; font-size: 22px; }
+    .card p { color: #aaa; font-size: 15px; }
+
+    /* Призыв к действию */
+    .cta {
+      text-align: center; padding: 80px 20px;
+      background: linear-gradient(135deg, #7b2ff7, #00d4ff);
+    }
+    .cta h2 { font-size: 36px; margin-bottom: 30px; }
+    .cta .btn {
+      background: #0f0f1a; color: #00d4ff;
+    }
+
+    /* Подвал */
+    footer {
+      text-align: center; padding: 30px; color: #666; font-size: 14px;
+    }
+
+    @media (max-width: 600px) {
+      nav { display: none; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="logo">🚀 GOPU SHOP</div>
+    <nav>
+      <a href="#">Товары</a>
+      <a href="#features">Преимущества</a>
+      <a href="#">оброщятся за покупкой</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h1>Дешовый игровой магазин <span>GOPU SHOP</span></h1>
+    <p>Здесь ты можеш преобристи UC,Вещи в метро рояль и т.Д. </p>
+    <a href="#" class="btn">Оформить заказ</a>
+  </section>
+
+  <section class="features" id="features">
+    <div class="card">
+      <div class="icon">⚡</div>
+      <h3>Моментально</h3>
+      <p>Заказ придет быстро и без ожидания. </p>
+    </div>
+    <div class="card">
+      <div class="icon">💰</div>
+      <h3>Выгодно</h3>
+      <p>Прозрачные цены без скрытых платежей и навязанных услуг.</p>
+    </div>
+    <div class="card">
+      <div class="icon">🛡️</div>
+      <h3>Надёжно</h3>
+      <p>Гарантия результата и поддержка 24/7 по любым вопросам.</p>
+    </div>
+  </section>
+
+  <section class="cta">
+    <h2>Готовы начать?</h2>
+    <a href="#" class="btn">Оставить заявку</a>
+  </section>
+
+  <footer>© 2026 Ваш бренд. Все права защищены.</footer>
+
+</body>
+</html>
